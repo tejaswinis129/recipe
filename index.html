@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recipe App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>🍳 Recipe App</h1>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search recipes or ingredients..."
+      />
+      <button id="clear-search" class="hidden">✖</button>
+    </div>
+
+    <div class="controls">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="veg">Veg</button>
+      <button data-filter="non-veg">Non-Veg</button>
+      <button data-filter="favorites">❤️ Favorites</button>
+
+      <select id="sort-select">
+        <option value="default">Sort</option>
+        <option value="title">Title (A-Z)</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <p id="recipe-counter">Showing 0 of 0 recipes</p>
+    <section id="recipe-container"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
